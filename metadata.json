@@ -1,0 +1,6 @@
+{
+  "name": "Harmonic Morphogenesis",
+  "description": "An interactive 3D sacred geometry simulation tracing creation from a single circle through Metatron's Cube, the Platonic solids, and the dodecahedron into the human body's chakras, meridians, and kundalini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
